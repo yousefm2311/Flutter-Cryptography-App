@@ -1,16 +1,48 @@
-# cryptography_app
+# Flutter Cryptography App
 
-A new Flutter project.
+A Flutter cryptography project focused on demonstrating encryption, decryption, and security-related UI workflows.
+
+## Status
+
+Public portfolio candidate.
+
+## Features
+
+- Cryptography-focused app concept
+- Encryption/decryption workflow foundation
+- Clean mobile UI structure
+- Ready for algorithm and usage documentation
+
+## Tech Stack
+
+- Flutter
+- Dart
+- Cryptography concepts
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+git clone https://github.com/yousefm2311/Flutter-Cryptography-App.git
+cd Flutter-Cryptography-App
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Security Notes
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Treat this as an educational or demonstration project unless reviewed for production security.
+- Never hardcode production keys or sensitive data.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Screenshots
+
+Add encryption/decryption flow screenshots before pinning this repository.
+
+```md
+![Cryptography flow](docs/screenshots/crypto-flow.png)
+```
+
+## Author
+
+Yousef Mohamed
+
+- GitHub: https://github.com/yousefm2311
